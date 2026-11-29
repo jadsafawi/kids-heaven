@@ -2,6 +2,8 @@
 
 A responsive toy store website built with React and Tailwind CSS for CSCI426 Advanced Web Programming (Project Phase 1).
 
+Live website: http://kidsheaven.infinityfreeapp.com
+
 ## Features
 
 - Home, Shop, Services, About, Contact and Cart pages
